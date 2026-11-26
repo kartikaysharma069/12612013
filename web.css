@@ -1,0 +1,507 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f4f7fb;
+    color: #111827;
+}
+
+#nav {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2% 6%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.logo span {
+    color: #1d6bf3;
+}
+
+#tabs {
+    display: flex;
+    gap: 28px;
+}
+
+#tabs a {
+    text-decoration: none;
+    color: #334155;
+    font-size: 15px;
+    padding-bottom: 4px;
+}
+
+#tabs a.active {
+    color: #1d6bf3;
+    border-bottom: 2px solid #1d6bf3;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.search-icon {
+    height: 20px;
+}
+
+#search {
+    background-color: #1d6bf3;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+#explore {
+    display: flex;
+    align-items: center;
+    min-height: 420px;
+    padding: 4% 6%;
+    background-image:
+        linear-gradient(to right, rgba(240, 247, 255, 0.96) 38%, rgba(240, 247, 255, 0.15) 75%),
+        url("https://images.stockcake.com/public/a/8/e/a8ed6fa4-5191-4df5-a3c1-c882e00a4055/productive-morning-setup-stockcake.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#text {
+    width: 45%;
+}
+
+.pill {
+    display: inline-block;
+    background-color: #1d6bf3;
+    color: white;
+    font-size: 12px;
+    padding: 5px 12px;
+    border-radius: 15px;
+    margin-bottom: 14px;
+}
+
+#text h1 {
+    font-size: 42px;
+    line-height: 1.15;
+    margin-bottom: 14px;
+}
+
+#text p {
+    font-size: 15px;
+    color: #475569;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-blue {
+    background-color: #1d6bf3;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-outline {
+    background-color: white;
+    color: #1d6bf3;
+    border: 1.5px solid #1d6bf3;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.section-title p {
+    font-size: 14px;
+    color: #475569;
+}
+
+#why {
+    width: 100%;
+    padding: 4% 6%;
+}
+
+.why-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 2%;
+}
+
+.box {
+    background-color: white;
+    width: 23.5%;
+    border-radius: 12px;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.ben {
+    height: 52px;
+    width: 52px;
+    object-fit: contain;
+    margin-bottom: 14px;
+}
+
+.boxtext h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.boxtext p {
+    font-size: 13px;
+    color: #475569;
+    line-height: 1.4;
+}
+
+#about {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    gap: 4%;
+    padding: 4% 6%;
+}
+
+#camimg {
+    width: 48%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+#abouthub {
+    width: 48%;
+}
+
+#abouthub h2 {
+    font-size: 28px;
+    margin-bottom: 14px;
+}
+
+#abouthub p {
+    font-size: 15px;
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+#resources {
+    width: 100%;
+    padding: 4% 6%;
+}
+
+.res-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 2%;
+}
+
+.rebox {
+    background-color: white;
+    width: 32%;
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    gap: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.resimg {
+    width: 42%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.inrebox {
+    width: 58%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.head {
+    font-size: 11px;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 4px;
+    width: fit-content;
+}
+
+.tag-blue {
+    background-color: #1d6bf3;
+}
+
+.tag-purple {
+    background-color: #8b5cf6;
+}
+
+.tag-green {
+    background-color: #10b981;
+}
+
+.inrebox h3 {
+    font-size: 14px;
+    line-height: 1.3;
+}
+
+.inrebox p {
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.4;
+}
+
+.read-link {
+    font-size: 12px;
+    color: #1d6bf3;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+#footer {
+    background-color: #0f172a;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    gap: 3%;
+    padding: 4% 6%;
+}
+
+.footsec {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 22%;
+    font-size: 13px;
+}
+
+.white-logo {
+    color: white;
+    margin-bottom: 6px;
+}
+
+.footsec h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.footlinks {
+    text-decoration: none;
+    color: #cbd5e1;
+}
+
+.news-form {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.news-form input {
+    width: 65%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+@media (max-width: 1024px) {
+    #nav {
+        padding: 1.5% 4%;
+    }
+
+    #tabs {
+        gap: 18px;
+    }
+
+    #explore {
+        padding: 5% 4%;
+        min-height: 360px;
+    }
+
+    #text {
+        width: 55%;
+    }
+
+    #text h1 {
+        font-size: 34px;
+    }
+
+    #why,
+    #about,
+    #resources,
+    #footer {
+        padding: 4% 4%;
+    }
+
+    .why-container {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .box {
+        width: 48.5%;
+        flex-direction: row;
+        text-align: left;
+        align-items: center;
+        gap: 16px;
+        padding: 20px;
+    }
+
+    .ben {
+        margin-bottom: 0;
+    }
+
+    .resimg {
+        width: 38%;
+        height: 100px;
+    }
+
+    .inrebox {
+        width: 62%;
+    }
+}
+
+@media (max-width: 768px) {
+    #tabs,
+    .nav-right {
+        display: none;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    #explore {
+        min-height: 280px;
+        padding: 6% 5%;
+        background-image:
+            linear-gradient(to right, rgba(240, 247, 255, 0.96) 50%, rgba(240, 247, 255, 0.25) 85%),
+            url("https://images.stockcake.com/public/a/8/e/a8ed6fa4-5191-4df5-a3c1-c882e00a4055/productive-morning-setup-stockcake.jpg");
+    }
+
+    #text {
+        width: 72%;
+    }
+
+    #text h1 {
+        font-size: 26px;
+    }
+
+    #text p {
+        font-size: 13px;
+    }
+
+    .btn-outline {
+        display: none;
+    }
+
+    .why-container {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .box {
+        width: 48%;
+        flex-direction: column;
+        text-align: center;
+        padding: 18px 12px;
+        gap: 8px;
+    }
+
+    #about {
+        flex-direction: row-reverse;
+        gap: 4%;
+        padding: 6% 5%;
+    }
+
+    #camimg {
+        width: 44%;
+    }
+
+    #abouthub {
+        width: 52%;
+    }
+
+    #abouthub h2 {
+        font-size: 20px;
+    }
+
+    #abouthub p {
+        font-size: 12px;
+    }
+
+    .res-container {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .rebox {
+        width: 100%;
+    }
+
+    .resimg {
+        width: 35%;
+        height: 100px;
+    }
+
+    .inrebox {
+        width: 65%;
+    }
+
+    #footer {
+        flex-wrap: wrap;
+        padding: 6% 5%;
+    }
+
+    .foot-brand {
+        width: 55%;
+    }
+
+    .foot-quick {
+        width: 40%;
+    }
+
+    .foot-topics,
+    .foot-news {
+        display: none;
+    }
+}
